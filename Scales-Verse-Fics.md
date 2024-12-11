@@ -1,3 +1,3 @@
-1. Scales
+1. [Scales](https://github.com/RedFrozenAngel/Scales-Verse/wiki/Scales)
 2. The things that happen during an impromptu shopping trip...
 3. Mafia Mer Meet-Up
