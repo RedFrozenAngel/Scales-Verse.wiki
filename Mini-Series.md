@@ -1,4 +1,4 @@
-This is a list of various Mini Series written by Tea_Drinker97 in the Scales Verse. Each Miniseries is complete unless stated otherwise. 
+This is a list of various Mini Series written by [Tea_Drinker97](https://archive.transformativeworks.org/users/Tea_Drinker97/pseuds/Tea_Drinker97) in the Scales Verse. Each Miniseries is complete unless stated otherwise. 
 
 While these are Mini Series, there are additional fics between them in the main Scales verse and as such, may contain spoilers if you have not read the fics in between. Refer to the [main list of Scales Verse fics](https://github.com/RedFrozenAngel/Scales-Verse/wiki/Scales-Verse-Fics) if necessary.
 
