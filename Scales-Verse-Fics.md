@@ -1,4 +1,4 @@
-This is a list of fics written by Tea_Drinker97 in the Scales verse. This series is ongoing.
+This is a list of fics written by [Tea_Drinker97](https://archive.transformativeworks.org/users/Tea_Drinker97/pseuds/Tea_Drinker97) in the Scales verse. This series is ongoing.
 
 ***
 
