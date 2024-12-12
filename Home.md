@@ -8,6 +8,4 @@ This wiki is dedicated tho the [Scales Universe](https://archive.transformativew
 
 ***
 
-[Characters](https://github.com/RedFrozenAngel/Scales-Verse/wiki/Characters)
-
-Chat Created Memes!
+See the Footer below for more links!
