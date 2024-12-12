@@ -1,6 +1,6 @@
 _**Pod Members** (m = mer)_
 
-**Pod-Leaders (Mates)** (Take Care of the Pod)
+**Pod-Leaders (Mates)**
 * [Kim (m)]
 * [Kamol]
 
@@ -33,3 +33,9 @@ _**Pod Members** (m = mer)_
   * Itt's Pod-Baby
 * [Toey]
   * Type's Pod-Baby
+
+***
+* Pod Leaders take care of the pod
+* Guards (pretty self-explanatory) they protect the pod through brute-force
+* Shaman advise/protect the pod through their psychic abilities
+* Sworn Sentry protect the pod through physical abilities (though their main job is to protect their shaman)
