@@ -1,5 +1,3 @@
-Latest Fic!
-> [Domino](https://archiveofourown.org/works/61190689)
+[List of Fics in the Scales Verse](https://github.com/RedFrozenAngel/Scales-Verse/wiki/Scales-Verse-Fics)
 
-Recently Updated!
-> [Glow](https://archiveofourown.org/works/60995455/chapters/156518881)
+[Characters](https://github.com/RedFrozenAngel/Scales-Verse/wiki/Characters)
