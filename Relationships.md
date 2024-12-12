@@ -44,7 +44,7 @@
 
 ***
 ## Sub Groups
-*Ditsy Cinnamon Roll Pod-Kid
+* Ditsy Cinnamon Roll Pod-Kid
   * Baiboon, Chay, Rain, Team
 * Chaotic Dumbsterfire (from worst to least)
   * Rain, Macau, Chay
