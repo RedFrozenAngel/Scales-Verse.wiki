@@ -2,7 +2,7 @@ This is a list of fics written by [Tea_Drinker97](https://archive.transformative
 
 ***
 
-1. [Scales](https://github.com/RedFrozenAngel/Scales-Verse/wiki/Scales)
+1. [Scales](https://archive.transformativeworks.org/works/41280798)
 2. [The things that happen during an impromptu shopping trip...](https://archive.transformativeworks.org/works/46041571)
 3. [Mafia Mer Meet-Up](https://archive.transformativeworks.org/works/46042144)
 4. [Salt Sickness is Nasty Business](https://archive.transformativeworks.org/works/46042804)
