@@ -1,10 +1,10 @@
-_**Pod Members** (m = mer)_
+# Pod Members _(m = mer)_
 
-**Pod-Leaders (Mates)**
+## Pod-Leaders (Mates)
 * [Kim (m)]
 * [Kamol]
 
-**Pod-Brothers**
+## Pod-Brothers
 * [Day]
   * Mate - Itt
 * [King (m)]
@@ -20,7 +20,7 @@ _**Pod Members** (m = mer)_
 * [Type]
   * Mate - Tharn
 
-**Pod-Baby**
+## Pod-Baby
 * [Baiboon]
   * Kim's Pod-Baby
 * [Chay (m)]
@@ -35,6 +35,7 @@ _**Pod Members** (m = mer)_
   * Type's Pod-Baby
 
 ***
+### Notes
 * Pod Leaders take care of the pod
 * Guards (pretty self-explanatory) they protect the pod through brute-force
 * Shaman advise/protect the pod through their psychic abilities
