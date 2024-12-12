@@ -3,3 +3,6 @@ Latest Fic!
 
 Recently Updated!
 > [Glow](https://archiveofourown.org/works/60995455/chapters/156518881)
+
+Discord Channel
+> Link
