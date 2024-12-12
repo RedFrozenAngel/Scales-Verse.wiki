@@ -2,4 +2,4 @@
 
 ***
 
-[[Characters](https://github.com/RedFrozenAngel/Scales-Verse/wiki/Characters)] [Pod Members] [Relationships] [Locations] []
+[[Characters](https://github.com/RedFrozenAngel/Scales-Verse/wiki/Characters)] [[Pod Members](https://github.com/RedFrozenAngel/Scales-Verse/wiki/Pod-Members)] [[Relationships](https://github.com/RedFrozenAngel/Scales-Verse/wiki/Relationships)] [Locations] []
