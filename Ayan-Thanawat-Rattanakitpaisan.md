@@ -1,4 +1,4 @@
-![Ayan](https://github.com/RedFrozenAngel/Scales-Verse/blob/bbf733f483517b2f03523d628c997ab5e46e47f7/Ayan.jpg)
+![Ayan](https://github.com/RedFrozenAngel/Scales-Verse/blob/0f63e74e63185e989a982724d2bfb0ee603cc297/Ayan.jpeg)
 <br>
 Actor: Khaotung Thanawat Ratanakitpaisan
 <br>
