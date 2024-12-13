@@ -1,10 +1,8 @@
-# Pod Members _(m = mer)_
-
-## Pod-Leaders (Mates)
+# Pod-Leaders (Mates)
 * [Kim (m)]
 * [Kamol]
 
-## Pod-Brothers
+# Pod-Brothers
 * [Day]
   * Mate - Itt
 * [King (m)]
@@ -20,7 +18,7 @@
 * [Type]
   * Mate - Tharn
 
-## Pod-Baby
+# Pod-Baby
 * [Baiboon]
   * Kim's Pod-Baby
 * [Chay (m)]
