@@ -1,4 +1,4 @@
-![Aek](https://github.com/RedFrozenAngel/Scales-Verse/blob/c16f4889994dd0ce94376f68c658873f8ae9459c/Aek.jpg)
+![Aek](https://github.com/RedFrozenAngel/Scales-Verse/blob/50fe695fc3b868eee641a18dfe2623f9633e38c6/Aek.jpg)
 <br>
 Actor: Chai Sinsophak Wijitwerot
 <br>
