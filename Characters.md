@@ -4,5 +4,5 @@ Listed below are the many characters included in the Scales verse (alphabeticall
 ***
 
 * [Aek Sinsophak Wijitwerot](https://github.com/RedFrozenAngel/Scales-Verse/wiki/Aek-Sinsophak-Wijitwerot)
-* Akk Kanaphan Puitrakul | Yok [@Bigfoot]
-* Ayan Thanawat Rattanakitpaisan [@Shortstop]
+* [Akk Kanaphan Puitrakul | Yok](https://github.com/RedFrozenAngel/Scales-Verse/wiki/Akk-Kanaphan-Puitrakul) [@Bigfoot]
+* [Ayan Thanawat Rattanakitpaisan](https://github.com/RedFrozenAngel/Scales-Verse/wiki/Ayan-Thanawat-Rattanakitpaisan) [@Shortstop]
