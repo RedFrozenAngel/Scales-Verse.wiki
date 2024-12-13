@@ -1,4 +1,5 @@
-![Akk](https://github.com/RedFrozenAngel/Scales-Verse/blob/01bf6286c880d3eb34f06166d362679190f8f3c9/Akk.jpg)
+![Akk](https://github.com/RedFrozenAngel/Scales-Verse/blob/f92fb1ea2f3de493eb0a82c2fa2e9ac0d8a05ce5/Akk.jpeg)
+![Yok](https://github.com/RedFrozenAngel/Scales-Verse/blob/f92fb1ea2f3de493eb0a82c2fa2e9ac0d8a05ce5/Yok.jpeg)
 <br>
 Actor: First Kanaphan Puitrakul
 <br>
