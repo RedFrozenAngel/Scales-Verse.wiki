@@ -38,3 +38,4 @@
 * Guards (pretty self-explanatory) they protect the pod through brute-force
 * Shaman advise/protect the pod through their psychic abilities
 * Sworn Sentry protect the pod through physical abilities (though their main job is to protect their shaman)
+* m = Mer
