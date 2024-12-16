@@ -1,4 +1,4 @@
-[[Scales Verse Fics](https://github.com/RedFrozenAngel/Scales-Verse/wiki/Scales-Verse-Fics)] [[Mini Series](https://github.com/RedFrozenAngel/Scales-Verse/wiki/Mini-Series)] [Lore] [Visions] [Chat Created Memes] [Other Verse Fics] [Gift Exchanges] []
+[[Scales Verse Fics](https://github.com/RedFrozenAngel/Scales-Verse/wiki/Scales-Verse-Fics)] [[Mini Series](https://github.com/RedFrozenAngel/Scales-Verse/wiki/Mini-Series)] [[Lore](https://github.com/RedFrozenAngel/Scales-Verse/wiki/Lore)] [Visions] [Chat Created Memes] [Other Verse Fics] [Gift Exchanges] []
 
 ***
 
