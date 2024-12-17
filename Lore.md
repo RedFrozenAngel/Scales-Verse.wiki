@@ -16,6 +16,21 @@ Generally considered to be the weakest. They have the hardest time summoning sto
 The mers who've lived equally on land and in water are somewhere between the rankings depending on their blood.
 
 ***
+# Boosting Power Levels
+
+So for merfolk, among their usual powerlevel based on blood, there are a few things that can boost a mer.
+
+1) Have a pod. The bigger the pod, the more power one will naturally siphon off and purify within their own core before passing it off in a continuous cycle that naturally boosts the power of the whole pod.
+
+2) Guards. These are merfolk who do train to protect their pod in the physical sense and are the next easiest to achieve as it is not a life-long commitment-type
+
+3) Be a pod leader. This is much easier as there is no special training required, simply the trust of the merfolk who give you their scales and the drive to do well by them.
+
+4) Sworn Sentry. Training alongside the shaman they intend to swear fidelity to, these merfolk take on a life-long commitment to protect their shaman by training up their forceful abilities and are the most powerful calamity bringers.
+
+5) Shaman. Merfolk who become shaman must first show signs of being naturally adept at shaman things (sensitive to the energies around them) before they can even attempt going through the rigorous (and sometimes very painful) training in order to become full-fledged shaman. The most powerful have been known to have visions, see through the eyes of someone else, and impose their will upon others.
+
+***
 # Merfolk are not a uniform species
 
 Some like to travel, others like to stay in one place. Some have migration patterns, others just go wherever without any sort of discernible pattern.
@@ -24,8 +39,45 @@ They do have some things they all share in common though, like abilities and the
 
 Most merfolk live in the midnight zone or deeper, since it's the safest place for them. Those who don't typically are out and about to keep an eye on the on-land merfolk and provide assistance should the need arise.
 
+It should also be noted, when merfolk are down in the deep sea (where there's no light but the stuff they make themselves) their skin tones change for two reasons. 1) They are cold-blooded, so they have a cool undertone, and 2) their scale glow will affect their overtone.
+
+Picture 1: How they typically look (in areas humans can see them)
+<br>![Deep Sea 1](https://github.com/RedFrozenAngel/Scales-Verse/blob/5b6d5b719af4fd07c1246a36c0770f05dd8b478c/Deep%20Sea%201.png)
+
+Picture 2: How they look in deep sea (midnightzone)
+<br>![Deep Sea 2](https://github.com/RedFrozenAngel/Scales-Verse/blob/5b6d5b719af4fd07c1246a36c0770f05dd8b478c/Deep%20Sea%202.png)
+
+*Please know that while I used Zo (Dunk) as an example, his scale color is actually that of a sunflower pallet, not blue. These are just some pictures that fit the vibe in my head. Thank you.
+
+***
+# Genders
+
+Merfolk can change genders or reproduce asexually. It's a choice tho. Typically based on a need for survival or for comfort.
+
+As for merfolk, for one they're born without a defined gender. As they grow their bodies will grow and/or drop gender-defining characteristics, though this is really only for ocean-raised mers.
+
+If their born on land, to protect themselves they look like any other human baby, sex included.
+
+If they're born in the ocean, they are actually born much earlier when they're super super tiny, in little clusters, so a mer can carry and have more babies at one time to up their chances of survival. So in the ocean, at birth, they're actually about the size of a golf ball. But, also in the ocean, they grow faster.
+
+The reason? Being in the ocean stimulates the merfolk gene, thus making them grow faster and develop a foundation to carry stronger abilities. So a merfolk that grows up in the ocean actually will reach maturity in about 12 or so years.
+
+Meanwhile, those who live on land, grow at the same pace as humans. Those that flip between the two grow faster than humans or land-raised mers, but can still pull off being 'human'.
+
+Human's don't really know this though since Mers in captivity don't say much to help further research on their species, and others just have no reason to explain their biology.
+
+***
+# Scale Color
+
+Fun fact: When merfolk are born, their Scales are transparent. As they get bigger, their scales start taking on the color of their pod leader (and if there is no pod leader, then they take on the colors of their parents in a dual-hue kind of affect)
+
+If they happen to change pod-leaders when they're young enough, their scales will shift (again, taking on a dual-hue affect) to match
+
+All mers take on the slightest hint of their pod leader's color (like along the tips of their tails or as a glare when light hits it a certain way), but in general once they start learning to hunt on their own (we're talking about 8-10 by human standards) that's when their scales have fully colored.
+
 ***
 # Ressessive Merfolk
+
 Ressessive Merfolk are anyone with a dormant merfolk gene. A lot of humans technically fall under this category, but the farther in lineage one gets from someone who's actually had an active mer gene, the less likely they'll be able to trigger it.
 
 ***
@@ -40,15 +92,6 @@ Familial Pods, or Birth Pods, are the groups merfolk are born into. Some may cho
 3) Loosing a pod/being perminantly seperated from them can be very dangerous for the remaining merfolk, as the sudden severing of those bonds can have detrimental affects on them. (This manifested for Kim in him not being able to join a pre-existing pod because the bonds were too much at one time)
 
 ***
-# Lore specifically about Kim's Pod
-Kim's pod is very large (very likely the largest in the world), which wouldn't work for most merfolk.
-
-If there had been that many that were just merfolk, their bonds would overwhelm and slowly kill them, but Kim (who previously couldn't even join a regular-sized pod because of his damaged instincts due to the abrupt severing of his familial-pod bonds), managed to find a way around this by anchoring his bonds in the humans of his pod, thus making bond-interaction much less overwhelming. By taking on a human mate, then human pod-baby, he was able to set a standard by using his bonds to the humans around him to ground the bonds he formed with other merfolk.
-
-As he did this, he subconsciously influenced the other merfolk in his pod to do the same, and as such their pod is massive, and the bonds are not overwhelming, but there's also enough variety that it naturally boosts the merfolks' health and power.
-
-***
-
 # Fading
 
 Fading is a depressive state merfolk can fall into that can quickly become fatal.
@@ -76,8 +119,25 @@ These are rituals only they can facilitate and do, and are most effective during
 
 Something to note, is that merfolk are more powerful in pods. The larger the pod, the stronger they become. So with Kim's pod being as large as it is, Tea (who was already a notably powerful shaman by ocean-standards to begin with) is among some of the strongest shaman currently alive. That also means that there are abilities he's learning about that he didn't know he had before. Tea has a particular knack for predicting future events, but with the pod boosting his own power and through the use of a cleansing ritual, it's evolved into actual visions. And that's just one of them. More unique powers are sure to start popping up soon.
 
+***
+
 Whether this is a good or bad thing we'll just have to wait and see.
 
+Most merfolk are good at either physical (fighting + hardening their scales + etc.), forceful (disaster summoning + external energy manipulation + etc.), or healing.
+
+But for those rare few that show a knack for the psychic (high levels of intuition + energy sensitivity) they are presented with the option to become Shaman.
+
+If they choose to accept, they are trained to increase their intuition, healing, and energy sensing + manipulation.
+
+A trainee cannot become a shaman without a sworn sentry.
+
+Because they cripple their physical powers, they need someone to protect them, and thus will not get bestowed a prayer bead necklace until they have found and bonded to their sworn sentry
+
+Some go decades before finding a sworn sentry (Tea happened to be extremely lucky an met Fang when he was still a guppy)
+
+Sworn Sentries are the ones who help imbue the mixture of blood and scales into a shaman's back to form those power-blocking tattoos
+
+No one else is allowed to as it is both sacred and extremely dangerous (only a shaman/sentry pair who's already sworn oaths can pull it off without it accidentally killing them)
 
 ***
 # Sworn Sentry
@@ -102,19 +162,12 @@ Sharing scales in any way (i.e. for pod jewelry/as a thank you/etc.) is always a
 "What Team didn’t add is that land-culture doesn’t do it as much as ocean culture. However, to ocean mers, to call someone their pod leader and yet not give that person one of their scales is extremely insulting as it implies that they either don’t fully trust their pod leader or that they’re purposefully disregarding an important ocean-culture ritual to be disrespectful."
 
 ***
-# Boosting Power Levels
+# Lore specifically about Kim's Pod
+Kim's pod is very large (very likely the largest in the world), which wouldn't work for most merfolk.
 
-So for merfolk, among their usual powerlevel based on blood, there are a few things that can boost a mer.
+If there had been that many that were just merfolk, their bonds would overwhelm and slowly kill them, but Kim (who previously couldn't even join a regular-sized pod because of his damaged instincts due to the abrupt severing of his familial-pod bonds), managed to find a way around this by anchoring his bonds in the humans of his pod, thus making bond-interaction much less overwhelming. By taking on a human mate, then human pod-baby, he was able to set a standard by using his bonds to the humans around him to ground the bonds he formed with other merfolk.
 
-1) Have a pod. The bigger the pod, the more power one will naturally syphon off and purify within their own core before passing it off in a continous cycle that naturally boosts the power of the whole pod.
-
-2) Guards. These are merfolk who do train to protect their pod in the physical sense and are the next easiest to achieve as it is not a life-long commitment-type
-
-3) Be a pod leader. This is much easier as there is no special training required, simply the trust of the merfolk who give you their scales and the drive to do well by them.
-
-4) Sworn Sentry. Training alongside the shaman they intend to swear fieldty to, these merfolk take on a life-long commitment to protect their shaman by training up their forecful abilities and are the most powerful calamity bringers.
-
-5) Shaman. Merfolk who become shaman must first show signs of being naturally adept at shaman things (sensitive to the energies around them) before they can even attempt going through the rigorus (and sometimes very painful) training in order to become full-fleged shaman. The most powerful have been known to have visions, see through the eyes of someone else, and impose their will upon others.
+As he did this, he subconsciously influenced the other merfolk in his pod to do the same, and as such their pod is massive, and the bonds are not overwhelming, but there's also enough variety that it naturally boosts the merfolks' health and power.
 
 Currently, the line-up for those within these 'special rankings' include the following:
 <br>Pod Leader - Kim
@@ -137,61 +190,3 @@ With the bolstering of the pod, the current list of things Tea and Fang can do i
 - Extreme Energy Manipulation (can manipulate energy to form more scales around his body, protect parts of his body, and fuel harder hits)
 - Summon Disasters (there are always a few clouds wherever he goes because he has that much power; he can summon terrifying  hurricanes by himself with such swiftness it's actually terrifying)
 - Blood bending (by manipulating the water and salt in a person's blood, he can control it the same way he would any other liquid)
-
-***
-# Deep Sea Changes
-
-I would just like it to be noted, when merfolk are down in the deep sea (where there's no fucking light but the stuff they make themselves) their skin tones change for two reasons. 1) They are cold-blooded, so they have a cool undertone, and 2) their scale glow will affect their overtone.
-
-Picture 1: How they typically look (in areas humans can see them)
-<br>![Deep Sea 1](https://github.com/RedFrozenAngel/Scales-Verse/blob/5b6d5b719af4fd07c1246a36c0770f05dd8b478c/Deep%20Sea%201.png)
-
-Picture 2: How they look in deep sea (midnightzone)
-<br>![Deep Sea 2](https://github.com/RedFrozenAngel/Scales-Verse/blob/5b6d5b719af4fd07c1246a36c0770f05dd8b478c/Deep%20Sea%202.png)
-
-*Please know that while I used Zo (Dunk) as an example, his scale color is actually that of a sunflower pallet, not blue. These are just some pictures that fit the vibe in my head. Thank you.
-
-***
-# Scale Color
-
-Fun fact: When merfolk are born, their Scales are transparent. As they get bigger, their scales start taking on the color of their pod leader (and if there is no pod leader, then they take on the colors of their parents in a dual-hue kind of affect)
-
-If they happen to change pod-leaders when they're young enough, their scales will shift (again, taking on a dual-hue affect) to match
-
-All mers take on the slightest hint of their pod leader's color (like along the tips of their tails or as a glare when light hits it a certain way), but in general once they start learning to hunt on their own (we're talking about 8-10 by human standards) that's when their scales have fully colored.
-
-***
-# Choosing a Shaman
-
-Most merfolk are good at either physical (fighting + hardening their scales + etc.), forceful (disaster summoning + external energy manipulation + etc.), or healing.
-
-But for those rare few that show a knack for the psychic (high levels of intuition + energy sensitivity) they are presented with the option to become Shaman.
-
-If they choose to accept, they are trained to increase their intuition, healing, and energy sensing + manipulation.
-
-A trainee cannot become a shaman without a sworn sentry.
-
-Because they criple their physical powers, they need someone to protect them, and thus will not get bestowed a prayer bead necklace until they have found and bonded to their sworn sentry
-
-Some go decades before finding a sworn sentry (Tea happened to be extremely lucky an met Fang when he was still a guppy)
-
-Sworn Sentries are the ones who help imbue the mixture of blood and scales into a shaman's back to form those power-blocking tattoos
-
-No one else is allowed to as it is both sacred and extremely dangerous (only a shaman/sentry pair who's already sworn oaths can pull it off without it accidently killing them)
-
-***
-# Genders
-
-Merfolk can change genders or reproduce asexually. It's a choice tho. Typically based on a need for survival or for comfort.
-
-As for merfolk, for one they're born without a defined gender. As they grow their bodies will grow and/or drop gender-defining characteristics, though this is really only for ocean-raised mers.
-
-If their born on land, to protect themselves they look like any other human baby, sex included.
-
-If they're born in the ocean, they are actually born much earlier when they're super super tiny, in little clusters, so a mer can carry and have more babies at one time to up their chances of survival. So in the ocean, at birth, they're actually about the size of a golf ball. But, also in the ocean, they grow faster.
-
-The reason? Being in the ocean stimulates the merfolk gene, thus making them grow faster and develop a foundation to carry stronger abilities. So a merfolk that grows up in the ocean actually will reach maturity in about 12 or so years.
-
-Meanwhile, those who live on land, grow at the same pace as humans. Those that flip between the two grow faster than humans or land-raised mers, but can still pull off being 'human'.
-
-Human's don't really know this though since Mers in captivity don't say much to help further research on their species, and others just have no reason to explain their biology.
