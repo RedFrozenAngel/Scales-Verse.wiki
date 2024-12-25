@@ -1,5 +1,5 @@
 Latest Fic!
-> [Domino](https://archiveofourown.org/works/61190689)
+> [Holiday Special!](https://archiveofourown.org/works/61635373)
 
 Recently Updated!
 > [Glow](https://archiveofourown.org/works/60995455/chapters/156518881)
